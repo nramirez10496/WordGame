@@ -33,7 +33,6 @@ public class WordGame : MonoBehaviour
     public void ChooseWord() //Pick a random word from an array of words, and it becomes the correct word
     {
         correctWord = words[Random.Range(0, words.Length)].Trim().ToUpper();//chose randomly from all words, remove space, and capitalize  
-        Debug.Log(correctWord);///////////////REMOVE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     }
 
     public void ResetGame() //Should call ChooseWord, set attemptsRemaining to 3, remove all previous guesses
